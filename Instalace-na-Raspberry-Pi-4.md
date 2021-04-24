@@ -2,8 +2,9 @@ Zkopírovano podle tohoto návodu (pro případ smazání)
 https://gist.github.com/floehopper/99a0c8931f9d779b0998
 
 pi@raspberrypi ~ $ sudo raspi-config
-# Choose option 1 to "Expand Filesystem" - Ensures that all of the SD card storage is available to the OS
-# Choose Finish & reboot
+
+Choose option 1 to "Expand Filesystem" - Ensures that all of the SD card storage is available to the OS
+Choose Finish & reboot
 
 pi@raspberrypi ~ $ sudo apt-get update
 pi@raspberrypi ~ $ sudo apt-get upgrade
