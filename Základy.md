@@ -12,3 +12,5 @@ Snaha naistalovat pod Raspberry podle https://learn.adafruit.com/freq-show-raspb
 ale oboje nejde.
 
 Na android aplikaci to naštěstí psalo "not enough energy" --> zapojeni na USB3, které má větší napětí (?) a tam to funguje na výbornou.
+
+https://github.com/jviktes/Satelites-NOAA/blob/main/Images/2021-04-23%2008_57_21-Total%20Commander%20(x64)%209.22a%20-%20NOT%20REGISTERED.png
