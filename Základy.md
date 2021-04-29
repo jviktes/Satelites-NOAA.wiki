@@ -3,6 +3,7 @@ RTL2838
 Instalace - podle manuálu zde: 
 Důležité je přeinstalovat ovladače.
 Obrovské problémy typu jednou to jde, pak to zas nejde, 2dny zkoumání.
+https://www.zive.cz/clanky/promenime-dvb-t-dongle-v-analyzator-spektra-a-hledac-tajemnych-signalu/sc-3-a-185965/default.aspx
 
 Ovladače:
 v RTL-SDR je to jako RTL2832U OEM (0)
