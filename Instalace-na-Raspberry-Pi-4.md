@@ -21,7 +21,7 @@ pi@raspberrypi ~ $ sudo apt-get install cmake
 pi@raspberrypi ~ $ sudo apt-get install libusb-1.0-0-dev
 pi@raspberrypi ~ $ sudo apt-get install build-essential
 
-pi@raspberrypi ~ $ git clone git://git.osmocom.org/rtl-sdr.git
+pi@raspberrypi ~ $ git clone https://github.com/osmocom/rtl-sdr //git://git.osmocom.org/rtl-sdr.git
 pi@raspberrypi ~ $ cd rtl-sdr/
 pi@raspberrypi ~/rtl-sdr $ mkdir build
 pi@raspberrypi ~/rtl-sdr $ cd build
